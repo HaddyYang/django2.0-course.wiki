@@ -1,9 +1,13 @@
 ## Django2.0视频教程 wiki文档（杨仕航）
 Welcome to the django2.0-course wiki!
 
-教程地址：[Django2.0视频教程(B站)](https://space.bilibili.com/252028233/#/channel/detail?cid=28138)
+#### 教程说明
+(待补充)
 
-教程使用的开发环境：
+#### 教程地址
+[Django2.0视频教程(B站)](https://space.bilibili.com/252028233/#/channel/detail?cid=28138)
+
+#### 教程使用的开发环境：
 ![Python](https://img.shields.io/badge/Python-3.x-519dd9.svg)
 ![Django](https://img.shields.io/badge/Django-2.x-519dd9.svg)
 
@@ -14,6 +18,17 @@ Welcome to the django2.0-course wiki!
 1. 常见问题
 1. 求助
 1. 版权声明
+1. 如何Debug
+1. 如何自学并有效成长（进步）
+
+### 本教程所涉及的内容
+（也就是你将学会的内容）
+1. Python
+1. Django
+1. 前端（html、js、CSS）
+1. 前端框架（jQuery、Bootstrap）
+1. 部分Linux命令
+1. 部署
 
 ### 版权声明
-该教程的归作者杨仕航所有。不得擅自转载或用于商业用途。
+本教程的版权归作者杨仕航所有。不得擅自转载或用于商业用途。
