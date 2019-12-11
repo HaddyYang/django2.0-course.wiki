@@ -8,8 +8,12 @@ Welcome to the django2.0-course wiki!
 ![Django](https://img.shields.io/badge/Django-2.x-519dd9.svg)
 
 ### 编写wiki文档的大纲：
-1. 目录
+1. [目录](./Catalog)
 1. 每一节的知识点
 1. 知识点快速查找
 1. 常见问题
 1. 求助
+1. 版权声明
+
+### 版权声明
+该教程的归作者杨仕航所有。不得擅自转载或用于商业用途。
