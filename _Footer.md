@@ -1,1 +1,1 @@
-[[返回首页|Home.md]] | [[下一页|Catalog.md]]
+[[返回首页|Home]] | [[下一页|Catalog]]
