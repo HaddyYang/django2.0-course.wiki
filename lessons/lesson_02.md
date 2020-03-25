@@ -1,11 +1,11 @@
 # 第2节 入门仪式：Hello World
-> 该文档由 **杨仕航**，于2020年3月25号编写。
-教程地址：https://www.bilibili.com/video/BV1KW411h73s
+> 该文档由 **杨仕航**，于2020年3月25号编写。<br>
+教程地址：https://www.bilibili.com/video/BV1KW411h73s<br>
 代码地址：https://github.com/HaddyYang/django2.0-course
 
 ## 本节课概要
 本节课主要通过打开首页输出“Hello World”作为入门仪式，快速入门Django。<br>
-其中讲解Django如何创建项目、Django的项目目录结构、基本的Http协议内容（这个很重要）和刚创建Django项目的一些细节内容。
+其中包含Django如何创建项目、Django的项目目录结构、基本的Http协议内容（这个很重要）和刚创建Django项目的一些细节内容。
 
 ## 本节课内容
 ![第2节的思维导图](./minds/02.png)
