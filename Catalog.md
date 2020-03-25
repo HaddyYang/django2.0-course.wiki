@@ -3,7 +3,7 @@
 
 #### 第1部分 Django基本认识
 01.什么是Django<br>
-[02.入门仪式：Hello World](./lessons/lesson_02)<br>
+[02.入门仪式：Hello World](./lesson_02)<br>
 03.Django基本应用结构<br>
 04.使用模版显示内容<br>
 05.定制后台和修改模型
