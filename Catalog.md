@@ -2,7 +2,7 @@
 查看该教程的目录（可以点击对应章节查看具体内容）
 
 #### 第1部分 Django基本认识
-01.什么是Django<br>
+[01.什么是Django](./lesson_01)<br>
 [02.入门仪式：Hello World](./lesson_02)<br>
 03.Django基本应用结构<br>
 04.使用模版显示内容<br>

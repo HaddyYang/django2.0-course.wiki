@@ -30,6 +30,7 @@ Welcome to the django2.0-course wiki!
 1. 博客开发
 1. http协议
 1. 学习方式
+
 ![Django2.0视频教程的思维导图](./minds/learn.png)
 
 ### 版权声明
