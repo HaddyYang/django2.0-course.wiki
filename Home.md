@@ -17,6 +17,10 @@ Welcome to the django2.0-course wiki!
 1. 版权声明
 1. 如何Debug
 1. 如何自学并有效成长（进步）
+1. Django命令行速查
+1. Virtualenv常用的命令
+1. Linux常用的命令
+1. （更多... 例如Django常用的外键链式查询）
 
 ### 本教程所涉及的内容
 （也就是你将学会的内容）
